@@ -1,10 +1,140 @@
 ---
 import BaseLayout from '../components/BaseLayout.astro';
+import AdvisoryCard from '../components/AdvisoryCard.astro';
+import { getCollection } from 'astro:content';
+
+const advisory = (await getCollection('advisory')).sort((a, b) => a.data.order - b.data.order);
 ---
 
-<BaseLayout title="AI & Data Companies" description="SOC 2 readiness for AI and data companies with specialized advisory modules.">
+<BaseLayout title="AI & Data Companies" description="SOC 2 readiness for AI and data companies with specialized advisory modules for data governance, RAG, and model risk.">
   <section class="content">
     <h1>AI & Data Companies</h1>
-    <p>Coming soon.</p>
+
+    <p>AI and data companies face risks that standard startup control sets often miss: prompt injection, sensitive information disclosure, model and data poisoning, supply-chain vulnerabilities, and excessive agent autonomy. These risks are documented in frameworks like NIST AI RMF, NIST's GenAI SSDF profile, and the OWASP GenAI/LLM Top 10.</p>
+
+    <div class="callout">
+      <p><strong>Our approach:</strong> Standard SOC 2 readiness first. AI and data-specific hardening second. The advisory modules below are optional enhancements on top of mandatory Trust Services Criteria controls &mdash; they are not a separate AICPA standard.</p>
+    </div>
+
+    <div class="section">
+      <h2>Standard Controls vs. AI/Data Enhancements</h2>
+      <div class="distinction-grid">
+        <div class="distinction-box">
+          <h3>Standard SOC 2 Readiness</h3>
+          <p>Mandatory controls required for every SOC 2 audit:</p>
+          <ul>
+            <li>Logical access and privileged access</li>
+            <li>Change management</li>
+            <li>Incident response</li>
+            <li>Risk management</li>
+            <li>Vendor management</li>
+            <li>Backup and availability</li>
+            <li>Logging and monitoring</li>
+            <li>Confidentiality and privacy (where applicable)</li>
+          </ul>
+          <p><a href="/controls-evidence">View all 12 control domains &rarr;</a></p>
+        </div>
+        <div class="distinction-box enhancement">
+          <h3>AI/Data Advisory Enhancements</h3>
+          <p>Optional modules justified by AI-risk frameworks:</p>
+          <ul>
+            <li>Data lineage and training data governance</li>
+            <li>Prompt/response telemetry</li>
+            <li>RAG and retrieval governance</li>
+            <li>Model/provider vendor review</li>
+            <li>Agent approval gates</li>
+            <li>AI-assisted SDLC controls</li>
+            <li>Warehouse and analytics governance</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Advisory Modules</h2>
+      <p>Each module adds specific controls and documentation practices to address risks unique to AI and data-intensive products.</p>
+
+      <div class="advisory-grid">
+        {advisory.map((mod) => (
+          <AdvisoryCard
+            module_name={mod.data.module_name}
+            why_credible={mod.data.why_credible}
+            additions={mod.data.additions}
+          />
+        ))}
+      </div>
+    </div>
+
+    <div class="section cta-section">
+      <h2>Need AI-Specific Readiness Support?</h2>
+      <p>We help AI and data companies build a SOC 2 control environment that satisfies enterprise buyers and addresses the unique risks of AI products.</p>
+      <a href="/about" class="cta-button">Get in Touch</a>
+    </div>
   </section>
 </BaseLayout>
+
+<style>
+  .distinction-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 1rem;
+  }
+
+  .distinction-box {
+    background: var(--color-bg-alt);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+  }
+
+  .distinction-box.enhancement {
+    border-color: var(--color-accent);
+  }
+
+  .distinction-box h3 {
+    margin-bottom: 0.5rem;
+  }
+
+  .distinction-box p {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+  }
+
+  .distinction-box ul {
+    font-size: 0.9rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .advisory-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 1rem;
+  }
+
+  .cta-section {
+    text-align: center;
+    padding: 2rem;
+    background: var(--color-bg-alt);
+    border-radius: var(--radius);
+  }
+
+  .cta-section p {
+    max-width: 36rem;
+    margin: 0 auto 1.5rem;
+    color: var(--color-text-muted);
+  }
+
+  @media (max-width: 768px) {
+    .distinction-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .advisory-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+</style>

@@ -14,12 +14,12 @@ status: "open"
 
 | No | Status | Started (PST) | Completed (PST) | Description |
 |----|--------|---------------|------------------|-------------|
-| 04.1 | Open | | | Add advisory collection Zod schema to `src/content/config.ts`: module_name, order, why_credible, additions[] |
-| 04.2 | Open | | | Write 7 Markdown content files in `src/content/advisory/` — one per advisory module, with frontmatter matching schema and body content distilled from user doc |
-| 04.3 | Open | | | Create `src/components/AdvisoryCard.astro` — renders module name heading, credibility basis subtitle, bulleted additions list |
-| 04.4 | Open | | | Build `ai-data.astro` page: intro explaining "standard SOC 2 first, AI hardening second" positioning, AdvisoryCard grid querying advisory collection sorted by order, section distinguishing standard controls vs AI/data enhancements |
-| 04.5 | Open | | | Verify all 7 advisory files pass Zod validation via `astro build` |
-| 04.6 | Open | | | Stage and commit all Phase 04 changes |
+| 04.1 | Completed | 2026-05-22 10:54 PM | 2026-05-22 10:55 PM | Add advisory collection Zod schema to `src/content/config.ts`: module_name, order, why_credible, additions[] |
+| 04.2 | Completed | 2026-05-22 10:55 PM | 2026-05-22 10:57 PM | Write 7 Markdown content files in `src/content/advisory/` — one per advisory module, with frontmatter matching schema and body content distilled from user doc |
+| 04.3 | Completed | 2026-05-22 10:57 PM | 2026-05-22 10:58 PM | Create `src/components/AdvisoryCard.astro` — renders module name heading, credibility basis subtitle, bulleted additions list |
+| 04.4 | Completed | 2026-05-22 10:58 PM | 2026-05-22 10:59 PM | Build `ai-data.astro` page: intro explaining "standard SOC 2 first, AI hardening second" positioning, AdvisoryCard grid querying advisory collection sorted by order, section distinguishing standard controls vs AI/data enhancements |
+| 04.5 | Completed | 2026-05-22 10:59 PM | 2026-05-22 10:59 PM | Verify all 7 advisory files pass Zod validation via `astro build` |
+| 04.6 | Completed | 2026-05-22 10:59 PM | 2026-05-22 11:00 PM | Stage and commit all Phase 04 changes |
 
 ## Context
 
@@ -166,7 +166,5 @@ Additional context about training and inference data governance...
 
 ## Phase Summary
 
-_To be filled after completion._
-
-- **Changes:** TBD
-- **Commit:** TBD
+- **Changes:** Added advisory Zod schema to `src/content/config.ts`. Wrote 7 advisory module Markdown files in `src/content/advisory/`. Created `src/components/AdvisoryCard.astro` (module name, credibility callout, additions list). Built `src/pages/ai-data.astro` with "standard first, AI second" positioning, standard vs AI distinction grid, advisory card grid, and CTA.
+- **Commit:** `Phase 04: AI & Data Company Differentiator — advisory collection, 7 modules, AdvisoryCard component, and AI/data page`
