@@ -25,7 +25,7 @@ status: "open"
 | 00.9 | Completed | 2026-05-22 10:22 PM | 2026-05-22 10:24 PM | Create `public/CNAME` with `soc2.johnboen.com` and `public/favicon.svg` |
 | 00.10 | Completed | 2026-05-22 10:24 PM | 2026-05-22 10:25 PM | Verify `astro build` completes with zero errors |
 | 00.11 | Completed | 2026-05-22 10:25 PM | 2026-05-22 10:25 PM | Verify dev server runs at port 4333 and all pages render with navigation |
-| 00.12 | Started | 2026-05-22 10:25 PM | | Stage and commit all Phase 00 changes |
+| 00.12 | Completed | 2026-05-22 10:25 PM | 2026-05-22 10:26 PM | Stage and commit all Phase 00 changes |
 
 ## Context
 
