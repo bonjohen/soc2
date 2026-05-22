@@ -14,14 +14,14 @@ status: "open"
 
 | No | Status | Started (PST) | Completed (PST) | Description |
 |----|--------|---------------|------------------|-------------|
-| 05.1 | Open | | | Add services collection Zod schema to `src/content/config.ts`: name, order, duration, price_range, deliverables[] |
-| 05.2 | Open | | | Write 4 Markdown content files in `src/content/services/` — readiness-sprint, remediation-program, audit-support, continuous-compliance, with frontmatter and body from user doc |
-| 05.3 | Open | | | Create `src/components/ServiceCard.astro` — renders package name, duration badge, price range (labeled as estimate), bulleted deliverables, CTA link to /about |
-| 05.4 | Open | | | Create `src/components/DisclaimerBanner.astro` — styled callout (left-border accent) with array of disclaimer statements as props |
-| 05.5 | Open | | | Build `services.astro` page: ServiceCard grid querying services collection, RACI matrix table (from user doc), DisclaimerBanner with all 5 disclaimers |
-| 05.6 | Open | | | Verify pricing is labeled "market-informed estimates" — not presented as fixed pricing |
-| 05.7 | Open | | | Verify all 4 service files pass Zod validation via `astro build` |
-| 05.8 | Open | | | Stage and commit all Phase 05 changes |
+| 05.1 | Completed | 2026-05-22 11:01 PM | 2026-05-22 11:02 PM | Add services collection Zod schema to `src/content/config.ts`: name, order, duration, price_range, deliverables[] |
+| 05.2 | Completed | 2026-05-22 11:02 PM | 2026-05-22 11:04 PM | Write 4 Markdown content files in `src/content/services/` — readiness-sprint, remediation-program, audit-support, continuous-compliance, with frontmatter and body from user doc |
+| 05.3 | Completed | 2026-05-22 11:04 PM | 2026-05-22 11:05 PM | Create `src/components/ServiceCard.astro` — renders package name, duration badge, price range (labeled as estimate), bulleted deliverables, CTA link to /about |
+| 05.4 | Completed | 2026-05-22 11:04 PM | 2026-05-22 11:05 PM | Create `src/components/DisclaimerBanner.astro` — styled callout (left-border accent) with array of disclaimer statements as props |
+| 05.5 | Completed | 2026-05-22 11:05 PM | 2026-05-22 11:07 PM | Build `services.astro` page: ServiceCard grid querying services collection, RACI matrix table (from user doc), DisclaimerBanner with all 5 disclaimers |
+| 05.6 | Completed | 2026-05-22 11:07 PM | 2026-05-22 11:07 PM | Verify pricing is labeled "market-informed estimates" — not presented as fixed pricing |
+| 05.7 | Completed | 2026-05-22 11:07 PM | 2026-05-22 11:08 PM | Verify all 4 service files pass Zod validation via `astro build` |
+| 05.8 | Completed | 2026-05-22 11:08 PM | 2026-05-22 11:08 PM | Stage and commit all Phase 05 changes |
 
 ## Context
 
@@ -198,7 +198,5 @@ The Readiness Sprint is a tightly scoped 2-4 week engagement...
 
 ## Phase Summary
 
-_To be filled after completion._
-
-- **Changes:** TBD
-- **Commit:** TBD
+- **Changes:** Added services Zod schema to `src/content/config.ts`. Wrote 4 service package Markdown files in `src/content/services/`. Created `src/components/ServiceCard.astro` and `src/components/DisclaimerBanner.astro`. Built `src/pages/services.astro` with service card grid, RACI matrix table, and all 5 disclaimers.
+- **Commit:** `Phase 05: Services and Pricing — service collection, ServiceCard, DisclaimerBanner, RACI matrix, and disclaimers`

@@ -20,7 +20,16 @@ const advisorySchema = z.object({
   additions: z.array(z.string()),
 });
 
+const serviceSchema = z.object({
+  name: z.string(),
+  order: z.number(),
+  duration: z.string(),
+  price_range: z.string(),
+  deliverables: z.array(z.string()),
+});
+
 export const collections = {
   controls: defineCollection({ type: 'content', schema: controlSchema }),
   advisory: defineCollection({ type: 'content', schema: advisorySchema }),
+  services: defineCollection({ type: 'content', schema: serviceSchema }),
 };
