@@ -54,18 +54,18 @@ Open  ──>  Started  ──>  Completed
 
 | No | Status | Started (PST) | Completed (PST) | Description |
 |----|--------|---------------|------------------|-------------|
-| 00.1 | Open | | | Initialize Astro project: `package.json` (name: soc2, port 4333), `astro.config.mjs` (site: https://soc2.johnboen.com), `tsconfig.json` (strict) |
-| 00.2 | Open | | | Create `src/styles/global.css` — copy design tokens from sibling project, prune SDLC-specific styles, keep colors, typography, card/callout/container utilities, responsive breakpoints |
-| 00.3 | Open | | | Create `src/components/Nav.astro` — top nav with 7 links (What is SOC 2?, Process, Controls, AI & Data, Services, Tools, About), hamburger toggle for mobile with inline `<script>`, `aria-current="page"` on active link |
-| 00.4 | Open | | | Create `src/components/Footer.astro` — disclaimer text ("We provide SOC 2 readiness..."), copyright with dynamic year |
-| 00.5 | Open | | | Create `src/components/BaseLayout.astro` — HTML shell with `<title>`, `<meta name="description">`, Open Graph tags from props, global.css import, Nav + Footer wrapping `<slot />` |
-| 00.6 | Open | | | Create `src/config.ts` — site metadata: title, description, URL, author |
-| 00.7 | Open | | | Create placeholder pages for all routes: `index.astro`, `what-is-soc2.astro`, `readiness-process.astro`, `controls-evidence.astro`, `ai-data.astro`, `services.astro`, `tools.astro`, `about.astro` — each using BaseLayout with a heading and "Coming soon" text |
-| 00.8 | Open | | | Create `src/pages/404.astro` — styled 404 page with message and link back to home |
-| 00.9 | Open | | | Create `public/CNAME` with `soc2.johnboen.com` and `public/favicon.svg` |
-| 00.10 | Open | | | Verify `astro build` completes with zero errors |
-| 00.11 | Open | | | Verify dev server runs at port 4333 and all pages render with navigation |
-| 00.12 | Open | | | Stage and commit all Phase 00 changes |
+| 00.1 | Completed | 2026-05-22 10:21 PM | 2026-05-22 10:22 PM | Initialize Astro project: `package.json` (name: soc2, port 4333), `astro.config.mjs` (site: https://soc2.johnboen.com), `tsconfig.json` (strict) |
+| 00.2 | Completed | 2026-05-22 10:22 PM | 2026-05-22 10:24 PM | Create `src/styles/global.css` — copy design tokens from sibling project, prune SDLC-specific styles, keep colors, typography, card/callout/container utilities, responsive breakpoints |
+| 00.3 | Completed | 2026-05-22 10:22 PM | 2026-05-22 10:24 PM | Create `src/components/Nav.astro` — top nav with 7 links (What is SOC 2?, Process, Controls, AI & Data, Services, Tools, About), hamburger toggle for mobile with inline `<script>`, `aria-current="page"` on active link |
+| 00.4 | Completed | 2026-05-22 10:22 PM | 2026-05-22 10:24 PM | Create `src/components/Footer.astro` — disclaimer text ("We provide SOC 2 readiness..."), copyright with dynamic year |
+| 00.5 | Completed | 2026-05-22 10:22 PM | 2026-05-22 10:24 PM | Create `src/components/BaseLayout.astro` — HTML shell with `<title>`, `<meta name="description">`, Open Graph tags from props, global.css import, Nav + Footer wrapping `<slot />` |
+| 00.6 | Completed | 2026-05-22 10:22 PM | 2026-05-22 10:24 PM | Create `src/config.ts` — site metadata: title, description, URL, author |
+| 00.7 | Completed | 2026-05-22 10:22 PM | 2026-05-22 10:24 PM | Create placeholder pages for all routes: `index.astro`, `what-is-soc2.astro`, `readiness-process.astro`, `controls-evidence.astro`, `ai-data.astro`, `services.astro`, `tools.astro`, `about.astro` — each using BaseLayout with a heading and "Coming soon" text |
+| 00.8 | Completed | 2026-05-22 10:22 PM | 2026-05-22 10:24 PM | Create `src/pages/404.astro` — styled 404 page with message and link back to home |
+| 00.9 | Completed | 2026-05-22 10:22 PM | 2026-05-22 10:24 PM | Create `public/CNAME` with `soc2.johnboen.com` and `public/favicon.svg` |
+| 00.10 | Completed | 2026-05-22 10:24 PM | 2026-05-22 10:25 PM | Verify `astro build` completes with zero errors |
+| 00.11 | Completed | 2026-05-22 10:25 PM | 2026-05-22 10:25 PM | Verify dev server runs at port 4333 and all pages render with navigation |
+| 00.12 | Started | 2026-05-22 10:25 PM | | Stage and commit all Phase 00 changes |
 
 <!-- Added during finalization: split original scope items into atomic tasks. Added favicon task (00.9), dev server verification (00.11), and explicit commit task (00.12). -->
 
@@ -95,10 +95,8 @@ import { SITE } from '../config';
 
 ### Phase 00 Summary
 
-_To be filled after completion._
-
-- **Changes:** TBD
-- **Commit:** TBD
+- **Changes:** Initialized Astro project with `package.json`, `astro.config.mjs`, `tsconfig.json`. Created `src/styles/global.css` (design tokens from sibling project), `src/config.ts` (site metadata), `src/components/BaseLayout.astro` (HTML shell with meta tags), `src/components/Nav.astro` (responsive nav with 7 links and hamburger toggle), `src/components/Footer.astro` (disclaimer + copyright). Created 8 placeholder pages (`index`, `what-is-soc2`, `readiness-process`, `controls-evidence`, `ai-data`, `services`, `tools`, `about`) plus `404.astro`. Created `public/CNAME` and `public/favicon.svg`. Build verified with zero errors; dev server runs on port 4333.
+- **Commit:** `Phase 00: Scaffold and Infrastructure — Astro project with base layout, navigation, design tokens, and all route stubs`
 
 ---
 
