@@ -14,13 +14,13 @@ status: "open"
 
 | No | Status | Started (PST) | Completed (PST) | Description |
 |----|--------|---------------|------------------|-------------|
-| 03.1 | Open | | | Create `src/content/config.ts` with controls collection Zod schema: domain, order, description, requirements[], evidence_examples[{artifact, owner, frequency}], criteria[] |
-| 03.2 | Open | | | Write 12 Markdown content files in `src/content/controls/` — one per control domain, with frontmatter matching schema and body content distilled from user doc |
-| 03.3 | Open | | | Create `src/components/ControlCard.astro` — renders domain name heading, description, bulleted requirements, evidence table (artifact/owner/frequency), criteria tags |
-| 03.4 | Open | | | Build `controls-evidence.astro` page: intro explaining what auditors look for, ControlCard grid querying controls collection sorted by order, evidence naming convention section at bottom |
-| 03.5 | Open | | | Verify all 12 control files pass Zod validation via `astro build` |
-| 03.6 | Open | | | Verify cards render correctly at desktop and mobile widths |
-| 03.7 | Open | | | Stage and commit all Phase 03 changes |
+| 03.1 | Completed | 2026-05-22 10:46 PM | 2026-05-22 10:47 PM | Create `src/content/config.ts` with controls collection Zod schema: domain, order, description, requirements[], evidence_examples[{artifact, owner, frequency}], criteria[] |
+| 03.2 | Completed | 2026-05-22 10:47 PM | 2026-05-22 10:50 PM | Write 12 Markdown content files in `src/content/controls/` — one per control domain, with frontmatter matching schema and body content distilled from user doc |
+| 03.3 | Completed | 2026-05-22 10:50 PM | 2026-05-22 10:51 PM | Create `src/components/ControlCard.astro` — renders domain name heading, description, bulleted requirements, evidence table (artifact/owner/frequency), criteria tags |
+| 03.4 | Completed | 2026-05-22 10:51 PM | 2026-05-22 10:52 PM | Build `controls-evidence.astro` page: intro explaining what auditors look for, ControlCard grid querying controls collection sorted by order, evidence naming convention section at bottom |
+| 03.5 | Completed | 2026-05-22 10:52 PM | 2026-05-22 10:52 PM | Verify all 12 control files pass Zod validation via `astro build` |
+| 03.6 | Completed | 2026-05-22 10:52 PM | 2026-05-22 10:53 PM | Verify cards render correctly at desktop and mobile widths |
+| 03.7 | Completed | 2026-05-22 10:53 PM | 2026-05-22 10:53 PM | Stage and commit all Phase 03 changes |
 
 ## Context
 
@@ -213,7 +213,5 @@ Additional context about logical access controls...
 
 ## Phase Summary
 
-_To be filled after completion._
-
-- **Changes:** TBD
-- **Commit:** TBD
+- **Changes:** Created `src/content/config.ts` with controls Zod schema. Wrote 12 control domain Markdown files in `src/content/controls/`. Created `src/components/ControlCard.astro` (domain heading, criteria tags, requirements list, evidence table). Built `src/pages/controls-evidence.astro` with intro callout, control card grid, and evidence naming convention section.
+- **Commit:** `Phase 03: Controls and Evidence — content collection, 12 control domains, ControlCard component, and evidence page`
