@@ -28,8 +28,16 @@ const serviceSchema = z.object({
   deliverables: z.array(z.string()),
 });
 
+const toolSchema = z.object({
+  name: z.string(),
+  category: z.enum(['compliance', 'operational']),
+  good_fit: z.string(),
+  cautions: z.string(),
+});
+
 export const collections = {
   controls: defineCollection({ type: 'content', schema: controlSchema }),
   advisory: defineCollection({ type: 'content', schema: advisorySchema }),
   services: defineCollection({ type: 'content', schema: serviceSchema }),
+  tools: defineCollection({ type: 'content', schema: toolSchema }),
 };

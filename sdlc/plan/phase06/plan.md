@@ -14,12 +14,12 @@ status: "open"
 
 | No | Status | Started (PST) | Completed (PST) | Description |
 |----|--------|---------------|------------------|-------------|
-| 06.1 | Open | | | Add tools collection Zod schema to `src/content/config.ts`: name, category (compliance|operational), good_fit, cautions |
-| 06.2 | Open | | | Write ~15 Markdown content files in `src/content/tools/` — compliance: vanta, drata, secureframe, sprinto, thoropass, onetrust, strike-graph; operational: jira-confluence, linear, github-gitlab, google-microsoft-365, aws-azure-gcp, okta-auth0-entra, slack, notion — with frontmatter from user doc |
-| 06.3 | Open | | | Create `src/components/ToolCard.astro` — renders tool name, category badge (styled differently for compliance vs operational), good-fit text, cautions callout |
-| 06.4 | Open | | | Build `tools.astro` page: intro, two sections ("Compliance Automation Platforms" and "Operational Systems as Evidence Sources"), ToolCard grid per section querying tools collection filtered by category |
-| 06.5 | Open | | | Verify all tool files pass Zod validation via `astro build` |
-| 06.6 | Open | | | Stage and commit all Phase 06 changes |
+| 06.1 | Completed | 2026-05-22 11:09 PM | 2026-05-22 11:10 PM | Add tools collection Zod schema to `src/content/config.ts`: name, category (compliance|operational), good_fit, cautions |
+| 06.2 | Completed | 2026-05-22 11:10 PM | 2026-05-22 11:13 PM | Write ~15 Markdown content files in `src/content/tools/` |
+| 06.3 | Completed | 2026-05-22 11:13 PM | 2026-05-22 11:14 PM | Create `src/components/ToolCard.astro` |
+| 06.4 | Completed | 2026-05-22 11:14 PM | 2026-05-22 11:15 PM | Build `tools.astro` page |
+| 06.5 | Completed | 2026-05-22 11:15 PM | 2026-05-22 11:15 PM | Verify all tool files pass Zod validation via `astro build` |
+| 06.6 | Completed | 2026-05-22 11:15 PM | 2026-05-22 11:16 PM | Stage and commit all Phase 06 changes |
 
 ## Context
 
@@ -191,7 +191,5 @@ Additional context about Vanta as a compliance platform...
 
 ## Phase Summary
 
-_To be filled after completion._
-
-- **Changes:** TBD
-- **Commit:** TBD
+- **Changes:** Added tools Zod schema to `src/content/config.ts`. Wrote 15 tool evaluation Markdown files in `src/content/tools/` (7 compliance, 8 operational). Created `src/components/ToolCard.astro`. Built `src/pages/tools.astro` with compliance and operational sections.
+- **Commit:** `Phase 06: Tools Landscape — tools collection, 15 evaluations, ToolCard component, and tools page`
