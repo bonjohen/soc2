@@ -109,12 +109,12 @@ import { SITE } from '../config';
 
 | No | Status | Started (PST) | Completed (PST) | Description |
 |----|--------|---------------|------------------|-------------|
-| 01.1 | Open | | | Create `src/components/HeroSection.astro` — props: headline, subheadline, ctaText, ctaHref; full-width centered section with accent CTA button |
-| 01.2 | Open | | | Build `index.astro` home page: HeroSection with SOC 2 readiness headline, "why SOC 2 matters" section (enterprise sales enablement), 4 service package overview cards (name + one-line + link to /services), engagement CTA at bottom |
-| 01.3 | Open | | | Style hero section and home page content sections using design tokens — ensure responsive at desktop and mobile |
-| 01.4 | Open | | | Verify home page renders correctly at desktop (>768px) and mobile (≤768px) widths |
-| 01.5 | Open | | | Verify `astro build` succeeds |
-| 01.6 | Open | | | Stage and commit all Phase 01 changes |
+| 01.1 | Completed | 2026-05-22 10:35 PM | 2026-05-22 10:36 PM | Create `src/components/HeroSection.astro` — props: headline, subheadline, ctaText, ctaHref; full-width centered section with accent CTA button |
+| 01.2 | Completed | 2026-05-22 10:36 PM | 2026-05-22 10:38 PM | Build `index.astro` home page: HeroSection with SOC 2 readiness headline, "why SOC 2 matters" section (enterprise sales enablement), 4 service package overview cards (name + one-line + link to /services), engagement CTA at bottom |
+| 01.3 | Completed | 2026-05-22 10:36 PM | 2026-05-22 10:38 PM | Style hero section and home page content sections using design tokens — ensure responsive at desktop and mobile |
+| 01.4 | Completed | 2026-05-22 10:38 PM | 2026-05-22 10:39 PM | Verify home page renders correctly at desktop (>768px) and mobile (≤768px) widths |
+| 01.5 | Completed | 2026-05-22 10:39 PM | 2026-05-22 10:39 PM | Verify `astro build` succeeds |
+| 01.6 | Completed | 2026-05-22 10:39 PM | 2026-05-22 10:40 PM | Stage and commit all Phase 01 changes |
 
 <details>
 <summary>Phase 01 Context</summary>
@@ -134,10 +134,8 @@ import { SITE } from '../config';
 
 ### Phase 01 Summary
 
-_To be filled after completion._
-
-- **Changes:** TBD
-- **Commit:** TBD
+- **Changes:** Created `src/components/HeroSection.astro` (headline, subheadline, CTA button with gradient background). Rebuilt `src/pages/index.astro` with HeroSection, "Why SOC 2 Matters" 4-item value grid, "How We Help" 4 service overview cards linking to `/services`, and bottom engagement CTA. All sections responsive with grid layouts collapsing to single column on mobile.
+- **Commit:** `Phase 01: Landing Page — hero section, value proposition, service overview cards, and engagement CTA`
 
 ---
 
