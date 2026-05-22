@@ -2,9 +2,147 @@
 import BaseLayout from '../components/BaseLayout.astro';
 ---
 
-<BaseLayout title="What is SOC 2?" description="Understanding SOC 2 compliance, Trust Services Criteria, and readiness requirements.">
+<BaseLayout title="What is SOC 2?" description="Understanding SOC 2 compliance, Trust Services Criteria, report types, and readiness requirements for technology companies.">
   <section class="content">
     <h1>What is SOC 2?</h1>
-    <p>Coming soon.</p>
+
+    <p>SOC 2 is a compliance framework developed by the American Institute of Certified Public Accountants (AICPA) for evaluating how organizations manage data and protect customer information. It assesses your controls across five Trust Services Criteria: security, availability, processing integrity, confidentiality, and privacy.</p>
+
+    <p>For B2B SaaS, AI, data, and developer-tooling companies, SOC 2 is the baseline expectation. Enterprise buyers require it before signing procurement contracts, and prospects evaluate your security posture before they evaluate your product.</p>
+
+    <div class="section">
+      <h2>Defining Your Scope</h2>
+      <p>Scope defines the boundary of what the audit will evaluate. Getting scope right is the single most important decision in the readiness process &mdash; too broad and you'll spend months remediating low-risk areas; too narrow and the report won't satisfy your buyers.</p>
+
+      <p>Your scope includes:</p>
+      <ul>
+        <li><strong>Services</strong> &mdash; the products and offerings covered by the report</li>
+        <li><strong>Systems</strong> &mdash; infrastructure, applications, and environments that support those services</li>
+        <li><strong>Data</strong> &mdash; the types of information processed, stored, or transmitted</li>
+        <li><strong>People</strong> &mdash; roles and teams with access to in-scope systems</li>
+        <li><strong>Processes</strong> &mdash; workflows that operate and maintain controls</li>
+        <li><strong>Vendors</strong> &mdash; third parties that affect your control environment</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Trust Services Criteria</h2>
+      <p>Every SOC 2 engagement includes Security. The other four criteria are selected based on your business model, customer commitments, and the nature of data you handle.</p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Criterion</th>
+              <th>Include When</th>
+              <th>Typical Target Customers</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Security</strong></td>
+              <td>Always &mdash; required for every SOC 2 report</td>
+              <td>Everyone pursuing SOC 2</td>
+            </tr>
+            <tr>
+              <td><strong>Availability</strong></td>
+              <td>Uptime, resilience, or disaster recovery commitments</td>
+              <td>SaaS, infrastructure, dev tooling, data platforms</td>
+            </tr>
+            <tr>
+              <td><strong>Processing Integrity</strong></td>
+              <td>Accurate, complete, and timely processing is core to your product</td>
+              <td>Analytics, data pipelines, fintech, ETL</td>
+            </tr>
+            <tr>
+              <td><strong>Confidentiality</strong></td>
+              <td>You store or process confidential business information</td>
+              <td>B2B SaaS, AI/data platforms</td>
+            </tr>
+            <tr>
+              <td><strong>Privacy</strong></td>
+              <td>You process personal information subject to privacy commitments</td>
+              <td>Consumer-facing or privacy-intensive products</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Type 1 vs. Type 2 Reports</h2>
+      <p>SOC 2 reports come in two types. Most companies start with Type 1 and graduate to Type 2, but the right choice depends on your timeline and buyer requirements.</p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Aspect</th>
+              <th>Type 1</th>
+              <th>Type 2</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Evaluates</strong></td>
+              <td>Control design as of a point in time</td>
+              <td>Design + operating effectiveness over a period</td>
+            </tr>
+            <tr>
+              <td><strong>Observation Period</strong></td>
+              <td>None (point-in-time snapshot)</td>
+              <td>3&ndash;12 months (3 months common for first-time)</td>
+            </tr>
+            <tr>
+              <td><strong>Best Fit</strong></td>
+              <td>Near-term deal support; controls implemented but no operating history</td>
+              <td>Operational discipline; strongest buyer assurance</td>
+            </tr>
+            <tr>
+              <td><strong>Practical Path</strong></td>
+              <td>Often a stepping stone to Type 2</td>
+              <td>Provides the strongest assurance to enterprise buyers</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Readiness Assessment Checklist</h2>
+      <p>Before engaging an auditor, evaluate where your organization stands against these six readiness questions:</p>
+
+      <ol class="checklist">
+        <li>Are in-scope systems, environments, and vendors documented?</li>
+        <li>Are applicable Trust Services Criteria selected and justified?</li>
+        <li>Is there a controls matrix with control ID, criterion mapping, owner, and risk level?</li>
+        <li>Can the company produce evidence for access reviews, code reviews, change approvals, incidents, backups, and vendor assessments?</li>
+        <li>Are high-risk gaps translated into remediation items with owners and due dates?</li>
+        <li>Is there an evidence repository with naming conventions and a collection cadence for the observation window?</li>
+      </ol>
+
+      <p>If you can't confidently answer "yes" to most of these, a <a href="/readiness-process">readiness sprint</a> will get you there.</p>
+    </div>
   </section>
 </BaseLayout>
+
+<style>
+  .table-wrapper {
+    overflow-x: auto;
+    margin-bottom: 1.5rem;
+  }
+
+  .checklist {
+    padding-left: 1.5rem;
+  }
+
+  .checklist li {
+    margin-bottom: 0.75rem;
+    color: var(--color-text);
+  }
+
+  .checklist li::marker {
+    color: var(--color-accent);
+    font-weight: 700;
+  }
+</style>

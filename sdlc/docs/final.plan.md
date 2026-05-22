@@ -148,15 +148,15 @@ import { SITE } from '../config';
 
 | No | Status | Started (PST) | Completed (PST) | Description |
 |----|--------|---------------|------------------|-------------|
-| 02.1 | Open | | | Write content for `what-is-soc2.astro`: scope definition, 5 Trust Services Criteria with selection logic table, Type 1 vs Type 2 comparison table, readiness assessment checklist — distill from user doc §Scope and Readiness Requirements |
-| 02.2 | Open | | | Build `what-is-soc2.astro` page with structured content: intro, TSC selection table, Type 1/Type 2 table, readiness checklist as styled list |
-| 02.3 | Open | | | Create `src/components/TimelineDiagram.astro` — pure HTML/CSS horizontal timeline (desktop) / vertical timeline (mobile) showing 4 phases: Intake (2-6 days), Assessment (9 days), Outputs (9 days), Follow-on (variable) |
-| 02.4 | Open | | | Write content for `readiness-process.astro`: step-by-step readiness process, sprint deliverables, intake workflow — distill from user doc §Readiness Sprint and §Intake Timeline |
-| 02.5 | Open | | | Build `readiness-process.astro` page with TimelineDiagram component and structured content |
-| 02.6 | Open | | | Verify both pages are scannable (headings, bullets, tables — reading time under 5 min each) |
-| 02.7 | Open | | | Verify responsive layout for tables and timeline at mobile widths |
-| 02.8 | Open | | | Verify `astro build` succeeds |
-| 02.9 | Open | | | Stage and commit all Phase 02 changes |
+| 02.1 | Completed | 2026-05-22 10:41 PM | 2026-05-22 10:43 PM | Write content for `what-is-soc2.astro`: scope definition, 5 Trust Services Criteria with selection logic table, Type 1 vs Type 2 comparison table, readiness assessment checklist — distill from user doc §Scope and Readiness Requirements |
+| 02.2 | Completed | 2026-05-22 10:41 PM | 2026-05-22 10:43 PM | Build `what-is-soc2.astro` page with structured content: intro, TSC selection table, Type 1/Type 2 table, readiness checklist as styled list |
+| 02.3 | Completed | 2026-05-22 10:41 PM | 2026-05-22 10:43 PM | Create `src/components/TimelineDiagram.astro` — pure HTML/CSS horizontal timeline (desktop) / vertical timeline (mobile) showing 4 phases: Intake (2-6 days), Assessment (9 days), Outputs (9 days), Follow-on (variable) |
+| 02.4 | Completed | 2026-05-22 10:41 PM | 2026-05-22 10:43 PM | Write content for `readiness-process.astro`: step-by-step readiness process, sprint deliverables, intake workflow — distill from user doc §Readiness Sprint and §Intake Timeline |
+| 02.5 | Completed | 2026-05-22 10:41 PM | 2026-05-22 10:43 PM | Build `readiness-process.astro` page with TimelineDiagram component and structured content |
+| 02.6 | Completed | 2026-05-22 10:43 PM | 2026-05-22 10:44 PM | Verify both pages are scannable (headings, bullets, tables — reading time under 5 min each) |
+| 02.7 | Completed | 2026-05-22 10:43 PM | 2026-05-22 10:44 PM | Verify responsive layout for tables and timeline at mobile widths |
+| 02.8 | Completed | 2026-05-22 10:44 PM | 2026-05-22 10:44 PM | Verify `astro build` succeeds |
+| 02.9 | Completed | 2026-05-22 10:44 PM | 2026-05-22 10:45 PM | Stage and commit all Phase 02 changes |
 
 <details>
 <summary>Phase 02 Context</summary>
@@ -177,10 +177,8 @@ import { SITE } from '../config';
 
 ### Phase 02 Summary
 
-_To be filled after completion._
-
-- **Changes:** TBD
-- **Commit:** TBD
+- **Changes:** Built `src/pages/what-is-soc2.astro` with scope definition, TSC selection table, Type 1 vs Type 2 comparison table, and readiness assessment checklist. Created `src/components/TimelineDiagram.astro` (pure HTML/CSS horizontal/vertical timeline with 4 phases). Built `src/pages/readiness-process.astro` with timeline diagram, phase detail sections, sprint deliverables grid, and CTA.
+- **Commit:** `Phase 02: Educational Content — SOC 2 fundamentals and readiness process pages with timeline diagram`
 
 ---
 
