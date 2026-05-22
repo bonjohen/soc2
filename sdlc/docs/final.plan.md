@@ -365,13 +365,13 @@ const controlSchema = z.object({
 
 | No | Status | Started (PST) | Completed (PST) | Description |
 |----|--------|---------------|------------------|-------------|
-| 07.1 | Open | | | Write content for `about.astro`: consultant positioning ("SOC 2 readiness and audit support for technology companies"), what the service can safely offer vs. what it should not claim, staffing/skillset overview (6 roles from user doc) |
-| 07.2 | Open | | | Add launch readiness section: acceptance criteria and suggested metrics tables from user doc §Launch Acceptance Criteria |
-| 07.3 | Open | | | Add first-version vs later-maturity roadmap table from user doc §First version versus later maturity |
-| 07.4 | Open | | | Build `about.astro` page with structured sections, DisclaimerBanner with full disclaimer set, and contact CTA (mailto link or calendar booking link) |
-| 07.5 | Open | | | Verify contact CTA works (link is functional) |
-| 07.6 | Open | | | Verify `astro build` succeeds |
-| 07.7 | Open | | | Stage and commit all Phase 07 changes |
+| 07.1 | Completed | 2026-05-22 11:17 PM | 2026-05-22 11:19 PM | Write content for `about.astro`: consultant positioning ("SOC 2 readiness and audit support for technology companies"), what the service can safely offer vs. what it should not claim, staffing/skillset overview (6 roles from user doc) |
+| 07.2 | Completed | 2026-05-22 11:17 PM | 2026-05-22 11:19 PM | Add launch readiness section: acceptance criteria and suggested metrics tables from user doc §Launch Acceptance Criteria |
+| 07.3 | Completed | 2026-05-22 11:17 PM | 2026-05-22 11:19 PM | Add first-version vs later-maturity roadmap table from user doc §First version versus later maturity |
+| 07.4 | Completed | 2026-05-22 11:17 PM | 2026-05-22 11:19 PM | Build `about.astro` page with structured sections, DisclaimerBanner with full disclaimer set, and contact CTA (mailto link or calendar booking link) |
+| 07.5 | Completed | 2026-05-22 11:19 PM | 2026-05-22 11:20 PM | Verify contact CTA works (link is functional) |
+| 07.6 | Completed | 2026-05-22 11:20 PM | 2026-05-22 11:20 PM | Verify `astro build` succeeds |
+| 07.7 | Completed | 2026-05-22 11:20 PM | 2026-05-22 11:21 PM | Stage and commit all Phase 07 changes |
 
 <details>
 <summary>Phase 07 Context</summary>
@@ -392,10 +392,8 @@ const controlSchema = z.object({
 
 ### Phase 07 Summary
 
-_To be filled after completion._
-
-- **Changes:** TBD
-- **Commit:** TBD
+- **Changes:** Built `src/pages/about.astro` with consultant positioning, "We Do / We Do Not" service boundary grid, 6-role staffing grid, first-version vs later-maturity roadmap, launch readiness metrics table, mailto CTA, and DisclaimerBanner with all 5 disclaimers.
+- **Commit:** `Phase 07: About and Contact — positioning, service boundaries, staffing, metrics, and contact CTA`
 
 ---
 

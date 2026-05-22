@@ -1,10 +1,265 @@
 ---
 import BaseLayout from '../components/BaseLayout.astro';
+import DisclaimerBanner from '../components/DisclaimerBanner.astro';
+
+const disclaimers = [
+  "We provide SOC 2 readiness, remediation, evidence preparation, and audit support. We do not issue SOC 2 reports or provide attestations.",
+  "Any formal SOC 2 examination must be performed by an independent licensed CPA firm.",
+  "Management remains responsible for defining scope, operating controls, and making management assertions.",
+  "We coordinate with auditors, but we do not act as the auditor and do not guarantee report outcomes.",
+  "Where privacy, employment, or customer-contract issues arise, legal counsel may be required in addition to readiness support.",
+];
 ---
 
-<BaseLayout title="About" description="About John Boen's SOC 2 readiness consulting practice.">
+<BaseLayout title="About" description="SOC 2 readiness consulting for technology companies. Learn about our approach, team, and how to get started.">
   <section class="content">
     <h1>About</h1>
-    <p>Coming soon.</p>
+
+    <div class="section">
+      <h2>What We Do</h2>
+      <p>We provide SOC 2 readiness and audit support for technology companies. Our service helps founders, CTOs, and security leads navigate the path from "we need SOC 2" to "we passed the audit" with clear scope, practical controls, and organized evidence.</p>
+
+      <p>We work with small and mid-sized SaaS, AI, data, developer-tooling, and B2B software companies &mdash; the companies where SOC 2 readiness is the difference between closing enterprise deals and losing them to competitors who already have a report.</p>
+    </div>
+
+    <div class="section">
+      <h2>What We Can Safely Offer</h2>
+      <div class="two-col">
+        <div class="offer-box yes">
+          <h3>We Do</h3>
+          <ul>
+            <li>Scope workshops and readiness assessments</li>
+            <li>Gap analysis and control mapping</li>
+            <li>Policy and procedure drafting</li>
+            <li>Evidence-plan design and repository setup</li>
+            <li>Remediation program management</li>
+            <li>Auditor coordination and request management</li>
+            <li>Control-owner coaching and training</li>
+            <li>AI/data-specific advisory modules</li>
+          </ul>
+        </div>
+        <div class="offer-box no">
+          <h3>We Do Not</h3>
+          <ul>
+            <li>Issue SOC 2 reports or attestations</li>
+            <li>Claim to "certify" companies</li>
+            <li>Provide an auditor's opinion</li>
+            <li>Guarantee audit outcomes</li>
+            <li>Act as the independent auditor</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Staffing and Skillset</h2>
+      <p>Our team covers the six core competencies needed to deliver SOC 2 readiness effectively:</p>
+
+      <div class="staffing-grid">
+        <div class="staff-item">
+          <h4>Readiness Lead</h4>
+          <p>SOC 2/GRC fluency. Owns scoping, criteria mapping, customer advisory, and executive communication.</p>
+        </div>
+        <div class="staff-item">
+          <h4>Cloud / DevOps / IAM</h4>
+          <p>Converts control requirements into workable AWS/Azure/GCP, IdP, and SDLC evidence patterns.</p>
+        </div>
+        <div class="staff-item">
+          <h4>Program Manager</h4>
+          <p>Runs request lists, owner follow-up, evidence calendar, auditor coordination, and status reporting.</p>
+        </div>
+        <div class="staff-item">
+          <h4>Documentation Specialist</h4>
+          <p>Produces concise policy and procedure sets that match actual practice.</p>
+        </div>
+        <div class="staff-item">
+          <h4>HR / Vendor / Privacy</h4>
+          <p>Supports onboarding/offboarding, training, contracts, vendor due diligence, and Privacy TSC edge cases.</p>
+        </div>
+        <div class="staff-item">
+          <h4>AI/Data Governance</h4>
+          <p>Lineage, warehouse access, RAG, agent workflows, and model-vendor review for the AI advisory modules.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Our Approach</h2>
+      <div class="two-col">
+        <div>
+          <h3>First Version</h3>
+          <ul>
+            <li>Readiness Sprint with controls matrix</li>
+            <li>Evidence inventory and standard policy pack</li>
+            <li>Remediation backlog and audit-support tracker</li>
+            <li>Manual + tool-agnostic by design</li>
+            <li>Executive summary + engineering remediation plan</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Later Maturity</h3>
+          <ul>
+            <li>Deeper automation integrations</li>
+            <li>Multi-framework mappings</li>
+            <li>Continuous control health dashboard</li>
+            <li>Security questionnaire support</li>
+            <li>Trust-center and sales enablement reporting</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Launch Readiness Metrics</h2>
+      <p>We hold ourselves to measurable targets:</p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Metric</th>
+              <th>Target</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Time from kickoff to scoped readiness report</td>
+              <td>10&ndash;20 business days</td>
+            </tr>
+            <tr>
+              <td>Core template library coverage</td>
+              <td>At least 12 templates ready</td>
+            </tr>
+            <tr>
+              <td>Controls matrix completeness</td>
+              <td>100% of scoped controls assigned owner and evidence source</td>
+            </tr>
+            <tr>
+              <td>Evidence inventory completeness</td>
+              <td>90%+ of controls mapped to primary artifact type</td>
+            </tr>
+            <tr>
+              <td>Executive readout deliverability</td>
+              <td>One board summary + one engineering backlog per engagement</td>
+            </tr>
+            <tr>
+              <td>Audit-support turnaround</td>
+              <td>Respond to auditor request triage within one business day</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section cta-section">
+      <h2>Get in Touch</h2>
+      <p>Ready to start your SOC 2 readiness journey? Reach out to discuss your scope, timeline, and goals.</p>
+      <a href="mailto:john@johnboen.com" class="cta-button">Email Us</a>
+    </div>
+
+    <DisclaimerBanner statements={disclaimers} />
   </section>
 </BaseLayout>
+
+<style>
+  .two-col {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 1rem;
+  }
+
+  .offer-box {
+    background: var(--color-bg-alt);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+  }
+
+  .offer-box.yes {
+    border-color: var(--color-accent);
+  }
+
+  .offer-box.no {
+    border-color: #f59e0b;
+  }
+
+  .offer-box h3 {
+    margin-bottom: 0.75rem;
+  }
+
+  .offer-box.yes h3 {
+    color: var(--color-accent);
+  }
+
+  .offer-box.no h3 {
+    color: #f59e0b;
+  }
+
+  .offer-box ul {
+    margin-bottom: 0;
+  }
+
+  .offer-box li {
+    font-size: 0.9rem;
+  }
+
+  .staffing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  .staff-item {
+    background: var(--color-bg-alt);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 1rem;
+  }
+
+  .staff-item h4 {
+    color: var(--color-accent);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .staff-item p {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    margin-bottom: 0;
+  }
+
+  .table-wrapper {
+    overflow-x: auto;
+  }
+
+  .cta-section {
+    text-align: center;
+    padding: 2rem;
+    background: var(--color-bg-alt);
+    border-radius: var(--radius);
+  }
+
+  .cta-section p {
+    max-width: 36rem;
+    margin: 0 auto 1.5rem;
+    color: var(--color-text-muted);
+  }
+
+  @media (max-width: 768px) {
+    .two-col {
+      grid-template-columns: 1fr;
+    }
+
+    .staffing-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .staffing-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
