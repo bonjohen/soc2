@@ -13,6 +13,14 @@ const controlSchema = z.object({
   criteria: z.array(z.string()),
 });
 
+const advisorySchema = z.object({
+  module_name: z.string(),
+  order: z.number(),
+  why_credible: z.string(),
+  additions: z.array(z.string()),
+});
+
 export const collections = {
   controls: defineCollection({ type: 'content', schema: controlSchema }),
+  advisory: defineCollection({ type: 'content', schema: advisorySchema }),
 };
