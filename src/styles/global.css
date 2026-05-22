@@ -52,6 +52,12 @@
 }
 
 /* ── Base Typography ── */
+@font-face {
+  font-family: 'Inter';
+  font-display: swap;
+  src: local('Inter');
+}
+
 html {
   font-size: 100%;
 }
